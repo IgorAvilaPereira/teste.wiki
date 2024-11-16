@@ -1,4 +1,6 @@
 # teste <br>
+## [./agora_vai](https://github.com/IgorAvilaPereira/teste/tree/main/./agora_vai) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./agora_vai/README.md) <br>
 ## [./aula1](https://github.com/IgorAvilaPereira/teste/tree/main/./aula1) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aula1/README.md) <br>
 [teste.sql](https://github.com/IgorAvilaPereira/teste/blob/main/./aula1/teste.sql) <br>
@@ -28,5 +30,9 @@
 [oi](https://github.com/IgorAvilaPereira/teste/blob/main/./aula7/oi) <br>
 ## [./aulaisdjfiosdjfs](https://github.com/IgorAvilaPereira/teste/tree/main/./aulaisdjfiosdjfs) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aulaisdjfiosdjfs/README.md) <br>
+## [./aulaisdjfiosdjfs2](https://github.com/IgorAvilaPereira/teste/tree/main/./aulaisdjfiosdjfs2) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aulaisdjfiosdjfs2/README.md) <br>
+## [./aulaisdjfiosdjfsghfghfghfgh](https://github.com/IgorAvilaPereira/teste/tree/main/./aulaisdjfiosdjfsghfghfghfgh) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aulaisdjfiosdjfsghfghfghfgh/README.md) <br>
 ## [./final](https://github.com/IgorAvilaPereira/teste/tree/main/./final) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./final/README.md) <br>

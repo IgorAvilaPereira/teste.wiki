@@ -36,3 +36,11 @@
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aulaisdjfiosdjfsghfghfghfgh/README.md) <br>
 ## [./final](https://github.com/IgorAvilaPereira/teste/tree/main/./final) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./final/README.md) <br>
+## [./opa](https://github.com/IgorAvilaPereira/teste/tree/main/./opa) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./opa/README.md) <br>
+## [./opadfdf](https://github.com/IgorAvilaPereira/teste/tree/main/./opadfdf) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./opadfdf/README.md) <br>
+## [./opadfdfdsgdfgfd](https://github.com/IgorAvilaPereira/teste/tree/main/./opadfdfdsgdfgfd) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./opadfdfdsgdfgfd/README.md) <br>
+## [./opadfdffdgdfgdfgfd](https://github.com/IgorAvilaPereira/teste/tree/main/./opadfdffdgdfgdfgfd) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./opadfdffdgdfgdfgfd/README.md) <br>

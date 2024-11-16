@@ -4,6 +4,10 @@
 [teste.sql](https://github.com/IgorAvilaPereira/teste/blob/main/./aula1/teste.sql) <br>
 [teste.txt](https://github.com/IgorAvilaPereira/teste/blob/main/./aula1/teste.txt) <br>
 [demo](https://github.com/IgorAvilaPereira/teste/blob/main/./aula1/demo) <br>
+## [./aula13](https://github.com/IgorAvilaPereira/teste/tree/main/./aula13) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aula13/README.md) <br>
+## [./aula14](https://github.com/IgorAvilaPereira/teste/tree/main/./aula14) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aula14/README.md) <br>
 ## [./aula2](https://github.com/IgorAvilaPereira/teste/tree/main/./aula2) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aula2/README.md) <br>
 [teste.txt](https://github.com/IgorAvilaPereira/teste/blob/main/./aula2/teste.txt) <br>
@@ -22,5 +26,7 @@
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aula7/README.md) <br>
 [sdfsdf.txt](https://github.com/IgorAvilaPereira/teste/blob/main/./aula7/sdfsdf.txt) <br>
 [oi](https://github.com/IgorAvilaPereira/teste/blob/main/./aula7/oi) <br>
+## [./aulaisdjfiosdjfs](https://github.com/IgorAvilaPereira/teste/tree/main/./aulaisdjfiosdjfs) <br>
+[README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./aulaisdjfiosdjfs/README.md) <br>
 ## [./final](https://github.com/IgorAvilaPereira/teste/tree/main/./final) <br>
 [README.md](https://github.com/IgorAvilaPereira/teste/blob/main/./final/README.md) <br>
